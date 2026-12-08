@@ -1,6 +1,7 @@
 #![forbid(unsafe_code)]
 //! AI-only bindings over the neutral Worker SDK. All privileged adapters are
 //! trusted local host code, not remotely configurable DTOs.
+pub mod local;
 mod runtime;
 mod worker;
 pub use loxi_ai_contracts as ai;
